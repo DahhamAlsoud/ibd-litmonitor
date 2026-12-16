@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://dahhamalsoud.github.io/ibd-litmonitor/about.html</loc>
-    <lastmod>2026-12-15T10:13:39.165Z</lastmod>
+    <loc>https://dahhamalsoud.github.io/ibd-litmonitor/index.html</loc>
+    <lastmod>2026-12-16T06:02:33.128Z</lastmod>
   </url>
   <url>
-    <loc>https://dahhamalsoud.github.io/ibd-litmonitor/index.html</loc>
-    <lastmod>2026-12-15T10:13:39.166Z</lastmod>
+    <loc>https://dahhamalsoud.github.io/ibd-litmonitor/about.html</loc>
+    <lastmod>2026-12-16T06:02:33.128Z</lastmod>
   </url>
   <url>
     <loc>https://dahhamalsoud.github.io/ibd-litmonitor/subscribe.html</loc>
-    <lastmod>2026-12-15T10:13:39.167Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dahhamalsoud.github.io/ibd-litmonitor/dashboard.html</loc>
-    <lastmod>2026-12-15T10:13:39.165Z</lastmod>
+    <lastmod>2026-12-16T06:02:33.129Z</lastmod>
   </url>
   <url>
     <loc>https://dahhamalsoud.github.io/ibd-litmonitor/DESIGN_DECISIONS.html</loc>
-    <lastmod>2026-12-15T10:13:39.165Z</lastmod>
+    <lastmod>2026-12-16T06:02:33.128Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dahhamalsoud.github.io/ibd-litmonitor/dashboard.html</loc>
+    <lastmod>2026-12-16T06:02:33.128Z</lastmod>
   </url>
 </urlset>
