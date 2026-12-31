@@ -5,41 +5,41 @@
     <link>https://dahhamalsoud.github.io/ibd-litmonitor</link>
     <description>IBD literature monitoring: AI &amp; Machine Learning</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:00:00 GMT</lastBuildDate>
 
 <item>
   <title><![CDATA[Development and Validation of a Foundation Model-Based System for Neoplasia Detection in Ulcerative Colitis Patients: A Multicenter Study.]]></title>
   <link>https://pubmed.ncbi.nlm.nih.gov/43243991/</link>
   <description><![CDATA[Digestive endoscopy : official journal of the Japan Gastroenterological Endoscopy Society - Multicenter study - Patients with ulcerative colitis (UC) face an elevated risk of colorectal cancer, yet colonoscopic surveillance for neoplasia remains challenging. We developed and validated a foundation-model-base...]]></description>
-  <pubDate>Wed, 30 Dec 2026 07:00:00 GMT</pubDate>
+  <pubDate>Thu, 31 Dec 2026 07:00:00 GMT</pubDate>
+  <category>AI &amp; Machine Learning</category>
+</item>
+<item>
+  <title><![CDATA[High-resolution metagenomic profiling identifies microbial determinants of inflammatory bowel disease heterogeneity.]]></title>
+  <link>https://pubmed.ncbi.nlm.nih.gov/43258548/</link>
+  <description><![CDATA[Cell host & microbe - The human gut microbiome contributes to the onset and progression of inflammatory bowel disease (IBD), including Crohn's disease and ulcerative colitis. These conditions are heterogeneous across cl...]]></description>
+  <pubDate>Thu, 31 Dec 2026 07:00:00 GMT</pubDate>
   <category>AI &amp; Machine Learning</category>
 </item>
 <item>
   <title><![CDATA[AI-Assisted Fidelity Monitoring in a Secondary Analysis of a Randomized Controlled Trial: Method Comparison of Human Review of AI-Generated Session Summaries vs Audio Review.]]></title>
   <link>https://pubmed.ncbi.nlm.nih.gov/43258051/</link>
   <description><![CDATA[Journal of medical Internet research - RCT - Fidelity monitoring in behavioral clinical trials is crucial for ensuring treatment integrity. The gold standard for fidelity monitoring-direct observation or audio review-is time and resource-inte...]]></description>
-  <pubDate>Wed, 30 Dec 2026 07:00:00 GMT</pubDate>
+  <pubDate>Thu, 31 Dec 2026 07:00:00 GMT</pubDate>
   <category>AI &amp; Machine Learning</category>
 </item>
 <item>
   <title><![CDATA[Discovery of a selective peptide inhibitor targeting TNFR1 via transformer-based model with anti-inflammatory activity.]]></title>
   <link>https://pubmed.ncbi.nlm.nih.gov/43253658/</link>
   <description><![CDATA[Bioorganic chemistry - Anti-TNF therapy has improved the treatment of inflammatory bowel disease (IBD), but neutralization of TNF-α at the ligand level is not receptor-subtype selective and can be limited by incomplete r...]]></description>
-  <pubDate>Wed, 30 Dec 2026 07:00:00 GMT</pubDate>
-  <category>AI &amp; Machine Learning</category>
-</item>
-<item>
-  <title><![CDATA[Noninvasive Interpretable Machine Learning Model and Nomogram for Early Identification of Intestinal Stricture in Ulcerative Colitis: Model Development and Validation Study.]]></title>
-  <link>https://pubmed.ncbi.nlm.nih.gov/43233367/</link>
-  <description><![CDATA[JMIR medical informatics - Intestinal stricture is a complication of ulcerative colitis (UC) that is associated with poor long-term outcomes. Assessment of stricture primarily relies on endoscopy, which increases patient bur...]]></description>
-  <pubDate>Wed, 30 Dec 2026 07:00:00 GMT</pubDate>
+  <pubDate>Thu, 31 Dec 2026 07:00:00 GMT</pubDate>
   <category>AI &amp; Machine Learning</category>
 </item>
 <item>
   <title><![CDATA[Disproportionality and fatal outcome classification of advanced therapy reports in inflammatory bowel disease using FAERS and JADER.]]></title>
   <link>https://pubmed.ncbi.nlm.nih.gov/43249589/</link>
   <description><![CDATA[Frontiers in immunology - Advanced therapies for inflammatory bowel disease (IBD) have heterogeneous adverse event reporting patterns. We examined how reference populations affect safety signals, how reported phenotypes rel...]]></description>
-  <pubDate>Wed, 30 Dec 2026 07:00:00 GMT</pubDate>
+  <pubDate>Thu, 31 Dec 2026 07:00:00 GMT</pubDate>
   <category>AI &amp; Machine Learning</category>
 </item>
 
